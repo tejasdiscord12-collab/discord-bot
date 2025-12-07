@@ -1,0 +1,20 @@
+node_modules/
+.env
+.DS_Store
+dist/
+coverage/
+npm-debug.log
+yarn-error.log
+package-lock.json
+# Keep package-lock.json if you want deterministic builds, but sometimes it causes issues across OS. 
+# Usually good to keep it, but removing it from ignore line above if you want to commit it.
+# I will keep package-lock.json committed as per best practice, so checking it out.
+# Re-writing:
+
+node_modules/
+.env
+.DS_Store
+dist/
+coverage/
+npm-debug.log
+yarn-error.log
