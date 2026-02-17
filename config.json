@@ -1,4 +1,5 @@
 {
+    "prefix": "!",
     "prohibitedWords": [
         "badword1",
         "badword2",
@@ -121,7 +122,8 @@
         "c.h.u.t.i.y.a",
         "f.u.c.k",
         "s.h.i.t",
-        "b.i.t.c.h"
+        "b.i.t.c.h",
+        "gm"
     ],
     "antiNuke": {
         "enabled": true,
@@ -160,5 +162,6 @@
         "muteDuration": 300000
     },
     "mutedRoleId": "MUTED_ROLE_ID",
-    "logChannelId": "YOUR_LOG_CHANNEL_ID"
+    "logChannelId": "YOUR_LOG_CHANNEL_ID",
+    "transcriptChannelId": "1468248152179212439"
 }

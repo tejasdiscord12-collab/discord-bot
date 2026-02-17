@@ -18,7 +18,11 @@ module.exports = {
                 }
             } else if (interaction.isModalSubmit()) {
                 if (interaction.customId.startsWith('ticket_modal_')) {
+                    const { handleTicketSubmit } = require('../utils/ticketUtils');
                     await handleTicketSubmit(interaction);
+                } else if (interaction.customId === 'ticket_close_modal') {
+                    const { handleTicketCloseSubmit } = require('../utils/ticketUtils');
+                    await handleTicketCloseSubmit(interaction);
                 } else if (interaction.customId.startsWith('mute_modal_')) {
                     const muteContext = require('../commands/moderation/muteContext');
                     await muteContext.handleModal(interaction);
